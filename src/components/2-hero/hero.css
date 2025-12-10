@@ -1,0 +1,58 @@
+/* ======================== table of contents ========================
+1- hero design
+2- hero design left section
+3- hero design avatar
+4- hero design title and paragaph
+5- meada
+≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠ table of contents ≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠*/
+
+/* 1- hero design */
+section.hero {
+  padding: 3rem 0;
+}
+/* ≠≠≠ hero design ≠≠≠ */
+
+/* 2- hero design left section */
+section.hero .left-section {
+  flex-grow: 1;
+}
+/* ≠≠≠ hero design left section ≠≠≠ */
+
+/* 3- hero design avatar */
+section.hero .parent-avatar .avatar-img {
+  width: 88px;
+  border-radius: 50%;
+  border: 1px solid #f9f6ff;
+}
+/* ≠≠≠ hero design avatar ≠≠≠ */
+
+/* 4- hero design title and paragaph */
+
+section.hero h1.title {
+  font-size: 2.85rem;
+  line-height: 3.3rem;
+  margin: 24px 0;
+  color: var(--title-color);
+}
+section.hero p.paragraph {
+  font-size: 1.4rem;
+  margin: 24px 0px 24px 6px;
+  color: var(--sub-title-color);
+}
+
+section.hero .icon-github {
+  font-size: 1.4rem;
+  color: var(--sub-title-color);
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+}
+/* ≠≠≠ hero design title and paragaph ≠≠≠ */
+
+/* 5- meada */
+@media (max-width: 1100px) {
+  .right-section {
+    display: none;
+  }
+}
+/* meada */

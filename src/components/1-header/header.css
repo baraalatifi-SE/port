@@ -1,0 +1,117 @@
+/* ======================== table of contents ========================
+1- header design
+2- header button design & icon 
+3- header nav design
+4- model responsive menu design
+5- Media Queries
+≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠ table of contents ≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠*/
+
+/* 1- header design */
+header.flex {
+  justify-content: space-between;
+  padding: 0 2.4rem;
+  margin-top: 1rem;
+}
+header .fixed {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(47, 47, 47, 0.934);
+}
+/* ≠≠≠ header design ≠≠≠ */
+
+/* 2- header button & icon design */
+header button {
+  font-size: 1.2rem;
+}
+
+header .icon-menu {
+  display: none;
+  justify-content: center;
+  background-color: var(--bgHeader);
+  height: 2.4rem;
+  width: 2.4rem;
+  border-radius: 50%;
+  border: 1px solid #c0a2f362;
+  cursor: pointer;
+}
+
+header button.mood {
+  display: flex;
+  justify-content: center;
+  background-color: var(--bgHeader);
+  height: 2.4rem;
+  width: 2.4rem;
+  border-radius: 50%;
+  border: 1px solid #c0a2f362;
+  cursor: pointer;
+}
+
+/* ≠≠≠ header button & icon design ≠≠≠ */
+
+/* 3- header nav design */
+header ul.flex {
+  gap: 16px;
+}
+
+header ul.flex li a {
+  color: var(--title-color);
+  font-weight: 500;
+}
+header ul.flex li a:hover {
+  color: #c0a2f3;
+}
+
+header.flex nav {
+  background-color: var(--bgHeader);
+  padding: 0.77rem 1.6rem;
+  border-radius: 55px;
+  box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.1);
+}
+
+header .fixed ul.model {
+  width: 75%;
+  margin: 2rem auto 0 auto;
+  border-radius: 1rem;
+  padding: 1rem 2rem;
+  background-color: var(--secondary-color);
+}
+
+header .fixed ul.model li {
+  border-bottom: 1px solid var(--border-color);
+  padding: 1rem 0;
+}
+
+header .fixed ul.model li:last-child {
+  border-bottom: none;
+}
+
+header .fixed ul.model li:first-child {
+  text-align: right;
+  padding-bottom: 0;
+  border: none;
+  padding-top: 0.5rem;
+}
+/* ≠≠≠ header nav design ≠≠≠ */
+
+/* 4- model responsive menu */
+header .fixed ul.model li a {
+  color: var(--title-color);
+}
+header .menu-btn {
+  display: none;
+}
+/* ≠≠ model responsive menu ≠≠ */
+
+/* 5- Media Queries */
+@media (max-width: 700px) {
+  header.flex nav {
+    display: none;
+  }
+  header .menu-btn {
+    display: block !important;
+  }
+  header .icon-menu {
+    display: flex;
+  }
+}
+/* ≠≠≠ Media Queries ≠≠≠ */

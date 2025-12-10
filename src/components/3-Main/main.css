@@ -1,0 +1,161 @@
+/* ======================== table of contents ========================
+1- main design
+2- right section
+3- left section
+4- Lottie animation right section
+5- article.card
+6- @media
+
+≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠ table of contents ≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠*/
+
+/* 1-  main design  */
+main.flex {
+  gap: 3rem;
+  align-items: start;
+}
+/* ≠≠≠  main design ≠≠≠  */
+
+/*  2-right section */
+main section.right-section {
+  /* flex-grow: 1; */
+}
+
+.card .box {
+  padding: 1rem 0.4rem;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 0.75rem;
+}
+
+.card .box .title {
+  color: var(--title-color);
+  text-transform: capitalize;
+}
+
+.card .box .paragraph {
+  color: var(--muted-text);
+}
+
+.card .box .flex {
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.card .box h3 {
+  margin: 0;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+main section.right-section.flex {
+  flex-wrap: wrap;
+  gap: 29px;
+  align-items: stretch;
+}
+
+/* ≠≠≠ right section ≠≠≠ */
+
+/* 3- left section */
+main section.left-section.flex {
+  flex-direction: column;
+  gap: 10px;
+}
+
+main section.left-section button {
+  width: 11rem;
+  background-color: var(--pill-bg);
+  padding: 0.75rem 0;
+  font-size: 1.05rem;
+  text-align: center;
+  cursor: pointer;
+  opacity: 0.5;
+  color: var(--title-color);
+  border-radius: 2px;
+  transition: 0.3s ease;
+}
+
+main section.left-section button:hover {
+  opacity: 1;
+}
+
+main section.left-section button.active {
+  opacity: 1;
+  color: var(--title-color);
+  font-weight: bold;
+  padding: 0.8rem 0;
+  border: 2px solid var(--accent-color);
+  border-radius: 2px;
+}
+/* ≠≠≠ left section ≠≠≠ */
+
+/* 4- Lottie animation right section */
+.code .lottie {
+  max-width: 110px;
+  width: 110px;
+  height: auto;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.lottie2 {
+  max-width: 50px;
+  width: 50px;
+  height: auto;
+  flex-shrink: 0;
+}
+
+.code .lottie2 {
+  max-width: 50px;
+  width: 50px;
+  height: auto;
+}
+/* ≠≠≠ Lottie animation right section ≠≠≠ */
+
+/* 5- article.card */
+article.card {
+  border: 1.3px solid var(--card-border);
+  border-radius: 12px;
+  background-color: var(--card-bg);
+  width: 266px;
+  height: 420px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  padding: 0;
+}
+
+article.card img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 9.9px;
+}
+/* ≠≠≠ article .card ≠≠≠ */
+
+/* 6- media */
+@media (max-width: 650px) {
+  main.flex {
+    gap: 3rem;
+    align-items: center;
+    flex-direction: column;
+  }
+
+  main section.left-section.flex {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  main section.left-section button {
+    width: 7rem;
+    padding: 0.75rem 0;
+    font-size: 0.9rem;
+  }
+
+  main section.right-section {
+    justify-content: center;
+  }
+}
+/* ≠≠≠ media ≠≠≠ */

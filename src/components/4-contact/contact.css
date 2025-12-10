@@ -1,0 +1,102 @@
+/* ======================== table of contents ========================
+1- section title & icon & p 
+2- input
+3- btn submut
+4- @meadia
+≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠ table of contents ≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠≠*/
+
+/* 1- section title & icon & p  */
+section span.icon-contact_mail {
+  margin-right: 1rem;
+  font-size: 1.8rem;
+  color: var(--title-color);
+}
+
+section h1.title {
+  font-size: 2.1rem;
+  color: var(--title-color);
+  margin-bottom: 1rem;
+}
+
+section p.paragraphh {
+  color: var(--muted-text);
+  font-size: 1.2rem;
+  margin-bottom: 2.3rem;
+}
+/* ≠≠≠ section title & icon & p ≠≠≠ */
+
+/* 2- input */
+section.contact-me label {
+  color: var(--title-color);
+}
+
+section.contact-me #message,
+section.contact-me #email {
+  all: unset;
+  background-color: var(--input-bg);
+  border: 1px solid var(--card-border);
+  width: 16rem;
+  padding: 0.5rem 1rem;
+  margin-left: 1rem;
+  border-radius: 5px;
+}
+/* ≠≠≠ input ≠≠≠ */
+
+section.contact-me form {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.25rem;
+}
+
+/* 3- btn submit */
+section.contact-me .submit {
+  background-color: var(--pill-bg);
+  padding: 0.75rem 1rem;
+  font-size: 1.05rem;
+  border: 1px solid var(--accent-color);
+  text-align: center;
+  cursor: pointer;
+  color: var(--title-color);
+  border-radius: 8px;
+}
+/* ≠≠≠ btn submit ≠≠≠ */
+
+/* 4- meadia */
+
+@media (max-width: 1100px) {
+  .constact-animation {
+    display: none;
+  }
+}
+@media (max-width: 650px) {
+  section.contact-me .animation {
+    display: none;
+  }
+  section.contact-me form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+  }
+
+  section.contact-me form div.flex {
+    flex-direction: column;
+    align-items: start;
+    gap: 20px;
+  }
+
+  section.contact-me #message,
+  section.contact-me #email {
+    width: 100%;
+    margin-left: 0;
+    padding: 0.5rem 0;
+  }
+
+  section.contact-me .submit {
+    margin-top: 1rem;
+    width: 30%;
+    align-self: center;
+  }
+}
+/* ≠≠≠ media ≠≠≠ */
+/* ≠≠≠ meadia ≠≠≠ */
